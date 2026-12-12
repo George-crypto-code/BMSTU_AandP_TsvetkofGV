@@ -311,10 +311,10 @@ static void bubbleSortKey(std::vector<int> &src, Compare key) {
 
 
 int main() {
-    // testFullRandomArray();
-    // testHalfRandomArray();
-    // testBitRandomArray();
-    // operationsTest();
+    testFullRandomArray();
+    testHalfRandomArray();
+    testBitRandomArray();
+    operationsTest();
     constexpr int n = 5;
     std::vector src = {11, 2, 15, 20, 100};
     bubbleSortKey(src, digit);
